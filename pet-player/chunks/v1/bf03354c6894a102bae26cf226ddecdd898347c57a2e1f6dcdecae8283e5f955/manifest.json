@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "runtime_version": 1,
+  "release_id": "bf03354c6894a102bae26cf226ddecdd898347c57a2e1f6dcdecae8283e5f955",
+  "chunk_size": 2097152,
+  "total_bytes": 27518308,
+  "files": [
+    {
+      "path": "ruffle/bae0d5b86e41210ba443.wasm",
+      "size": 13872777,
+      "sha256": "65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a",
+      "parts": [
+        {
+          "index": 0,
+          "offset": 0,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0000.bin",
+          "size": 2097152,
+          "sha256": "80ea8c063f56268c803dbc7be142317e04975562afac832602445270bcba254a"
+        },
+        {
+          "index": 1,
+          "offset": 2097152,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0001.bin",
+          "size": 2097152,
+          "sha256": "1cdda37a9e48c1c64c51b0a23960b497a0a0d9b55f0bcf8e88e2f4e501c671ec"
+        },
+        {
+          "index": 2,
+          "offset": 4194304,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0002.bin",
+          "size": 2097152,
+          "sha256": "c3367095bea2bd7bb475d1f187d574210fb0a2ebd91cc18d7fefe4811329b1d1"
+        },
+        {
+          "index": 3,
+          "offset": 6291456,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0003.bin",
+          "size": 2097152,
+          "sha256": "ae26db847576b4219473191f3d072498b02cd1fbcff28f1d2c72a7b5360dd621"
+        },
+        {
+          "index": 4,
+          "offset": 8388608,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0004.bin",
+          "size": 2097152,
+          "sha256": "7d2f27c3c19ccdbd6c205ccb0beeb5e17e1b59978a8c7416f5ef51b137f20b18"
+        },
+        {
+          "index": 5,
+          "offset": 10485760,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0005.bin",
+          "size": 2097152,
+          "sha256": "7fac46b1ae0b1211ec37e45a9aab5d1ae2e1912f29181f54107bf98a00431315"
+        },
+        {
+          "index": 6,
+          "offset": 12582912,
+          "path": "parts/65ecaee2726e50fa77f5625fdfb3b5674408b55e259b70c699b5c60c3364602a/0006.bin",
+          "size": 1289865,
+          "sha256": "e3b003e7a3b2e279e0cc4047bf656894508d0cbaee579ea2f3f1f44065c4b36b"
+        }
+      ]
+    },
+    {
+      "path": "ruffle/core.ruffle.a6584f4c154875f3f805.js",
+      "size": 102936,
+      "sha256": "9d5fe05c2b217d1235412e564fc35203028af10afdce76baf98694aa3ebaa18d",
+      "parts": [
+        {
+          "index": 0,
+          "offset": 0,
+          "path": "files/ruffle/core.ruffle.a6584f4c154875f3f805.js",
+          "size": 102936,
+          "sha256": "9d5fe05c2b217d1235412e564fc35203028af10afdce76baf98694aa3ebaa18d"
+        }
+      ]
+    },
+    {
+      "path": "ruffle/core.ruffle.f8e79026a9aea0a4e05d.js",
+      "size": 110264,
+      "sha256": "cbe7e17a427f30514695fd468b73184e7c8c19e64259df3c928cd3866e549513",
+      "parts": [
+        {
+          "index": 0,
+          "offset": 0,
+          "path": "files/ruffle/core.ruffle.f8e79026a9aea0a4e05d.js",
+          "size": 110264,
+          "sha256": "cbe7e17a427f30514695fd468b73184e7c8c19e64259df3c928cd3866e549513"
+        }
+      ]
+    },
+    {
+      "path": "ruffle/ecc5e233d534bdc785c1.wasm",
+      "size": 12974369,
+      "sha256": "ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f",
+      "parts": [
+        {
+          "index": 0,
+          "offset": 0,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0000.bin",
+          "size": 2097152,
+          "sha256": "e32d452f9dfac2c8b0c278288c303272e49e7962a798be206bac5551d0f1dc63"
+        },
+        {
+          "index": 1,
+          "offset": 2097152,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0001.bin",
+          "size": 2097152,
+          "sha256": "e47a6731dbf300ebeca5cf5d0ead11c3cf8b141d8bd217c1419630558990c235"
+        },
+        {
+          "index": 2,
+          "offset": 4194304,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0002.bin",
+          "size": 2097152,
+          "sha256": "5441a267498cdb03911b1f56da253d760165eee30c31503dd7e907ba472bf3dd"
+        },
+        {
+          "index": 3,
+          "offset": 6291456,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0003.bin",
+          "size": 2097152,
+          "sha256": "e80454d614611d0f416983e63ec22a2d5e6d6e00d6b3f179895ccc68bf9e28bb"
+        },
+        {
+          "index": 4,
+          "offset": 8388608,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0004.bin",
+          "size": 2097152,
+          "sha256": "744d62e5797b08bf3dcb1bc08b9fa9258e5f73fd44aa21ad18298c8ea405b5d1"
+        },
+        {
+          "index": 5,
+          "offset": 10485760,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0005.bin",
+          "size": 2097152,
+          "sha256": "d0ddb2a7771c2a6f43cc3768c96c1043639d3f8e2efbd641c0351ee8d553da70"
+        },
+        {
+          "index": 6,
+          "offset": 12582912,
+          "path": "parts/ef444093d654d9e7ba3090586caba5570ddb5cff6ea0f02ec048a0dc05d7d59f/0006.bin",
+          "size": 391457,
+          "sha256": "5a51ce3b3e834dc45c127a37f931828cd10f41fd147aab562d8a983f8f12ed22"
+        }
+      ]
+    },
+    {
+      "path": "ruffle/ruffle.js",
+      "size": 457962,
+      "sha256": "07a3382ad050b71dc8736e3f824a7d086ae4be2dbabd9aaf8a528819fc9b9515",
+      "parts": [
+        {
+          "index": 0,
+          "offset": 0,
+          "path": "files/ruffle/ruffle.js",
+          "size": 457962,
+          "sha256": "07a3382ad050b71dc8736e3f824a7d086ae4be2dbabd9aaf8a528819fc9b9515"
+        }
+      ]
+    }
+  ]
+}
