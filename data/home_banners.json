@@ -1,10 +1,26 @@
 {
-  "schema": 1,
-  "items": [
-    {
-      "url": "https://github.com/youzii-hash/xcsh/blob/main/123212321.png",
-      "sort_order": 10,
-      "enabled": true
-    }
-  ]
+    "ok": true,
+    "schema": 1,
+    "items": [
+        {
+            "url": "https://cdn.jsdmirror.cn/gh/youzii-hash/xcsh@main/123212321.png"
+        }
+    ],
+    "interval_ms": 3500,
+    "resource_delivery": {
+        "schema": "xiaocang.resource_delivery",
+        "version": 1,
+        "revision": 1798687825548,
+        "priority": "github",
+        "scope": [
+            "counter_cards",
+            "old_era",
+            "new_era",
+            "tools",
+            "banners",
+            "announcements"
+        ]
+    },
+    "revision": "b707314761f4d7a8bc4adeadfce1ab2148531b83df67adc77c4e40610c15d7fc",
+    "generated_at": "2026-12-31 11:32:03"
 }
