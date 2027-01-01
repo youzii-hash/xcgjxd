@@ -1,0 +1,205 @@
+{
+    "schema": 1,
+    "revision": "82a3fad0a537cefc64ad9d248f56a141d5c2ab53c778a2409bc2f159b705c254",
+    "item": {
+        "id": "notice_main",
+        "title": "公告",
+        "blocks": [
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "大家好！"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "折腾了个把月，小沧工具箱总算完工～"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "欢迎进群交流："
+                    },
+                    {
+                        "text": "1085140942",
+                        "href": "https://qm.qq.com/q/wph1tNC4tG"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "\n"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "为给大家提供最丝滑体验，我们做了这些努力："
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "-后台自动更新，每周更新数据不用再等待！"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "-内置自动选线，为你挑选最佳线路，数据极速加载！"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "另外，"
+                    },
+                    {
+                        "text": "手机脱机",
+                        "bold": true
+                    },
+                    {
+                        "text": "已经在收尾！争取下个月发布，敬请期待~"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "\n"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "新手踩了许多坑，参考了部分开源项目，在大佬们友善帮助下才能完成，"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "特别鸣谢（不分先后）："
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "·难留 耐心解答疑难"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "·HurryWang 指导获取榜单"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "·横杠 提供协议文档"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "·归居于尘 逍遥 提供灵感建议"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "\n"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "站在巨人的肩膀上，方见群星。"
+                    }
+                ]
+            },
+            {
+                "type": "paragraph",
+                "align": "left",
+                "runs": [
+                    {
+                        "text": "——致敬，每一位伟大的开源作者"
+                    }
+                ]
+            }
+        ],
+        "forced": false,
+        "starts_at": "",
+        "ends_at": "",
+        "starts_at_unix": 0,
+        "ends_at_unix": 0,
+        "revision": "82a3fad0a537cefc64ad9d248f56a141d5c2ab53c778a2409bc2f159b705c254"
+    },
+    "resource_delivery": {
+        "schema": "xiaocang.resource_delivery",
+        "version": 1,
+        "revision": 1798687825548,
+        "priority": "github",
+        "scope": [
+            "counter_cards",
+            "old_era",
+            "new_era",
+            "tools",
+            "banners",
+            "announcements"
+        ]
+    },
+    "etag": "5b886a2f295bd300ed8d993977d4b9106431ddd24a87201842e6508d720738ce",
+    "generated_at": "2027-01-01 13:30:45"
+}
