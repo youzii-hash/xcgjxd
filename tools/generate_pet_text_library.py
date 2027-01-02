@@ -78,10 +78,12 @@ def generate(archive, output, source_revision=''):
             body = encode({'kind': kind, 'records': rows})
             digest = hashlib.sha256(body).hexdigest()
             packed = encode({'gzip': base64.b64encode(gzip.compress(body, compresslevel=9, mtime=0)).decode('ascii')})
-            path = f'blocks/{kind}-{bucket}-{digest[:20]}.json'
+            payload_digest = hashlib.sha256(packed).hexdigest()
+            path = f'blocks/{kind}-{bucket}-{payload_digest[:20]}.json'
             (output / path).write_bytes(packed)
             descriptors.append({'kind': kind, 'bucket': bucket, 'width': width, 'count': len(rows),
-                                'sha256': digest, 'bytes': len(packed), 'raw_bytes': len(body), 'path': path})
+                                'sha256': digest, 'payload_sha256': payload_digest,
+                                'bytes': len(packed), 'raw_bytes': len(body), 'path': path})
     version = hashlib.sha256(encode(descriptors)).hexdigest()
     manifest = {'schema': 1, 'version': version, 'source_revision': source_revision,
                 'counts': {k: len(v) for k, v in records.items()}, 'blocks': descriptors,
